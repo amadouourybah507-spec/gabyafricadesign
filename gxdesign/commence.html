@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Explorez</title>
+</head>
+<body>
+    <style>
+        .hidden {
+          opacity: 0;
+          transform: translateY(50px);
+          transition: all 0.8s ease-out;
+        }
+    
+        .show {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        </style>
+
+<header>
+    <nav class="arround">
+        <h1 id="gaby">GxDesign</h1>
+        <ul>
+            <li> <a href="index.html">Acceuil</a></li>
+            <li> <a href="Design.html">Design</a></li>
+            <li> <a href="Formation.html">Formation</a></li>
+            <li> <a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+<section class="hidden">
+
+    <div class="text-cm">
+        <h1>Design unique  et sensoriel</h1>
+        <p>Nous concevons des expériances digitales alliant esthétique africaine contemporaine et minimalisme luxueux, pour immersion senvorielle inoubliable.</p>
+        <hr>
+    </div>
+
+    <div class="grid-flyer">
+        <div class="box-fly">
+            <a href="images/design/formation en bureautique.jpg"><img src="images/design/formation en bureautique.jpg" alt="" id="fly"></a>
+        </div>
+        <div class="box-fly">
+            <a href="images/design/DOMINEZ LES OUTILS INFORMATIQUES.jpg"><img src="images/design/DOMINEZ LES OUTILS INFORMATIQUES.jpg" alt="" id="fly"></a>
+        </div>
+        <div class="box-fly">
+            <a href="images/design/formation en infograpghie.jpg"><img src="images/design/formation en infograpghie.jpg" alt="" id="fly"></a>
+        </div>
+    </div>
+
+    <!--Section deux-->
+    <div class="grid-flyer">
+        <div class="box-fly">
+            <a href="images/design/Formation en communication.jpg"><img src="images/design/Formation en communication.jpg" alt="" id="fly"></a>
+        </div>
+        <div class="box-fly">
+            <a href="images/design/formation en informatique bureautique.jpg"><img src="images/design/formation en informatique bureautique.jpg" alt="" id="fly"></a>
+        </div>
+        <div class="box-fly">
+            <a href="images/design/formez vous en excels.jpg"><img src="images/design/formez vous en excels.jpg" alt="" id="fly"></a>
+        </div>
+    </div>
+    <footer>
+        <div class="item-pied">
+            <h1>Emotion</h1>
+            <p>Design unique aliant esthétique et minimalisme luxueux.</p>
+            <div class="icones">
+                <a href="#"><img src="images/Facebook.png" alt="" id="facebook"></a>
+                <a href="#"><img src="images/instagra.png" alt="" id="facebook"></a>
+                <a href="#"><img src="images/twter.png" alt="" id="facebook"></a>
+            </div>
+            <p>&copy; 2025. All rights reserved.</p>
+        </div>
+        <div class="item-pied">
+            <h3>CONTACTEZ-NOUS</h3>
+            <p><Strong>+224 </Strong>611 91 58 17</p>
+            <p><b>E-mail:</b><a id="message" href="mailto:amadouourybah507@gmail.com">Laissez nous un message</a></p>
+        </div>
+        <div class="item-pied">
+            <p><label for=""><h3>INSPIRARTION</h3></label></p>
+            <input type="text" name="" id="soumettre" placeholder="Votre adresse e-mail ici">
+            <button type="submit" id="btn-demande">SubScribe</button>
+        </div>
+    </footer>
+
+</section>
+<script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    });
+
+    document.querySelectorAll('.hidden').forEach((el) => observer.observe(el));
+  </script>
+        
+</body>
+</html>

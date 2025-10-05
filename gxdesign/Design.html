@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>About</title>
+</head>
+<body>
+
+    <style>
+        .hidden {
+          opacity: 0;
+          transform: translateY(50px);
+          transition: all 0.8s ease-out;
+        }
+    
+        .show {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        </style>
+
+    
+    <header>
+        <nav class="arround">
+            <h1 id="gaby">GxDesign</h1>
+            <ul>
+                <li> <a href="index.html">Acceuil</a></li>
+                <li> <a href="Design.html">Design</a></li>
+                <li> <a href="Formation.html">Formation</a></li>
+                <li> <a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <section class="hidden">
+    <div class="text-eblussant">
+        <h3>Design Eblouissant</h3> <br>
+        <p>Un site web unique alliant esthétique africaine <br> et minimalisme luxueux.</p>
+    </div>
+    </section>
+
+    <section class="hidden">
+    <!--Bloc image et texte 01-->
+    <div class="img-design-gr">
+        <div class="item-design">
+            <img src="images/giphy.gif" alt="" width="500px" id="btp-01">
+        </div>
+        <div class="texte-texte-droite">
+            <h3><strong>Expériance immersive</strong></h3> <br>
+            <p>Défilement parallaxe et micro-interactions <br> poétiques pour une navigation intuitive.</p>
+        </div>
+        </div>
+    <!--Bloc image et texte 02-->
+        <div class="img-design-gr">
+            <div class="item-design">
+                <img src="images/balazs-ketyi-_x335IZXxfc-unsplash.jpg" alt="" width="500px" id="btp-01">
+            </div>
+            <div class="texte-texte-droite">
+                <h3><strong>Expériance immersive</strong></h3> <br>
+                <p>Défilement parallaxe et micro-interactions <br> poétiques pour une navigation intuitive.</p>
+            </div>
+            </div>
+    </section>
+    <!--grid images-->
+    <section class="hidden">
+    <div class="text-c">
+        <h1>Galerie Eblouissante</h1>
+        <p>Découvrez des créations uniques alliant esthétique africaine et minimalisme luxueux.</p>
+    </div>
+        <div class="container-grid">
+            <div class="grid-01">
+                <img src="images/analyse.jpg" alt="" id="btp-img-01">
+            </div>
+            <div class="grid-02">
+                <img src="images/d.jpg" alt="" id="btp-img-02">
+                <img src="images/grader.jpg" alt="" id="btp-img-02">
+            </div>
+        </div>
+    </section>
+    <section class="hidden">
+        
+        <!--Foot-->
+        <div class="foote-bande">
+            <div class="item-foote-bande">
+                <h3>*️⃣*️⃣*️⃣*️⃣</h3>
+                <p>Le site conçu par Gaby-Africain-Design est véritable  <br>oeuvre d'art. L'harmonie des couleurs et les micro-interactions créent <br> un expériance unique et immersive. Un vrai bonheur visuel ! </p>
+                <div class="bloc-profiles">
+                <img src="images/bg.png" alt="" width="100" id="img-profile">
+                <p>Amadou Oury Bah</p>
+            </div>
+            </div>    
+        </div>
+        <section class="hidden">
+    <footer>
+        <div class="item-pied">
+            <h1>Emotion</h1>
+            <p>Design unique aliant esthétique et minimalisme luxueux.</p>
+            <div class="icones">
+                <a href="#"><img src="images/Facebook.png" alt="" id="facebook"></a>
+                <a href="#"><img src="images/instagra.png" alt="" id="facebook"></a>
+                <a href="#"><img src="images/twter.png" alt="" id="facebook"></a>
+            </div>
+            <p>&copy; 2025. All rights reserved.</p>
+        </div>
+        <div class="item-pied">
+            <h3>CONTACTEZ-NOUS</h3>
+            <p><Strong>+224 </Strong>611 91 58 17</p>
+            <p><b>E-mail:</b><a id="message" href="mailto:amadouourybah507@gmail.com">Laissez nous un message</a></p>
+        </div>
+        <div class="item-pied">
+            <p><label for=""><h3>INSPIRARTION</h3></label></p>
+            <input type="text" name="" id="soumettre" placeholder="Votre adresse e-mail ici">
+            <button type="submit" id="btn-demande">SubScribe</button>
+        </div>
+    </footer>
+
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('show');
+            }
+          });
+        });
+    
+        document.querySelectorAll('.hidden').forEach((el) => observer.observe(el));
+      </script>
+    
+</body>
+</html>

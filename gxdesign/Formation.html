@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <style>
+        .hidden {
+          opacity: 0;
+          transform: translateY(50px);
+          transition: all 0.8s ease-out;
+        }
+    
+        .show {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        </style>
+    
+    <header>
+        <nav class="arround">
+            <h1 id="gaby">GxDesign</h1>
+            <ul>
+                <li> <a href="index.html">Acceuil</a></li>
+                <li> <a href="Design.html">Design</a></li>
+                <li> <a href="Formation.html">Formation</a></li>
+                <li> <a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <section class="hidden">
+    <div class="container-zIndex">
+        <div class="item-zIndex">
+            <h1>Formations Créatives</h1>
+            <p>Apprenez à créer des designs unique alliant esthètiques africaine et minimalisme luxueux pour vos projets.</p>
+        </div>
+    </section>
+    <section class="hidden">
+        <div class="container-img-zindex">
+            <div class="item-z">
+               <div class="box-1">
+                <h3>Cours Interactifs</h3>
+                <p>Explorez des cours interactifs sur le design sensoriel et les micro-interactions pour enrichir vos compétances.</p>
+               </div>
+                <img src="images/15660-1b.jpg" alt="" id="im-f-1">
+            </div>
+            <div class="item-z">
+                <div class="box-1">
+                    <h3>Ateliers Pratiques</h3>
+                    <p>Participez à nos ateliers pour maîtriser le design graphique et l'expérience utilisateur de manière immersive.</p>
+                </div>
+                <img src="images/53056.jpg" alt="" id="im-f-2">
+            </div>
+        </div>
+    </div>
+    </section>
+    <section class="hidden">
+    <div class="container-lart">
+        <div class="item-lart">
+            <img src="images/iminformatique.jpg" alt="" id="img-lrt">
+            <h2>Découvrez l'art du design web sonsoriel avec Gaby Africain Design.</h2>
+            <p>Gaby Africain Design crée des site web uniques alliant esthètique africaine contemporaine et minimalisme luxueux. Explorez des designs éblouissants, des micro-interactions poétiques et une expérience immersive qui privilégie l'émotion visuelle tout en assurant un navigation intuitive.Transformez votre présence en ligne avec nous</p>
+            <code><i>5/08/2024. 1 min read</i></code>
+        </div>
+        <div class="item-lart">
+            <img src="images/devv.jpg" alt="" id="img-lrt">
+            <h2>Découvrez l'art du design web sonsoriel avec Gaby Africain Design.</h2>
+            <p>Plongez dans l'univers de Gaby Africain Design,où l'esthètique africaine contemporaine rencontre le minimalisme luxueux. Explorez des créations graphiques éblouissantes, des micro-interactions poétiques et une expérience immersive qui éveillent les émotions tout en garantissant un navigation intuitive. Transformez votre vision en réalité.</p>
+            <code><i>5/08/2024. 1 min read</i></code>
+        </div>
+    </div>
+    </section>
+    <section class="hidden">
+<footer>
+    <div class="item-pied">
+        <h1>Emotion</h1>
+        <p>Design unique aliant esthétique et minimalisme luxueux.</p>
+        <div class="icones">
+            <a href="#"><img src="images/Facebook.png" alt="" id="facebook"></a>
+            <a href="#"><img src="images/instagra.png" alt="" id="facebook"></a>
+            <a href="#"><img src="images/twter.png" alt="" id="facebook"></a>
+        </div>
+        <p>&copy; 2025. All rights reserved.</p>
+    </div>
+    <div class="item-pied">
+        <h3>CONTACTEZ-NOUS</h3>
+        <p><Strong>+224 </Strong>611 91 58 17</p>
+        <p><b>E-mail:</b><a id="message" href="mailto:amadouourybah507@gmail.com">Laissez nous un message</a></p>
+    </div>
+    <div class="item-pied">
+        <p><label for=""><h3>INSPIRARTION</h3></label></p>
+        <input type="text" name="" id="soumettre" placeholder="Votre adresse e-mail ici">
+        <button type="submit" id="btn-demande">SubScribe</button>
+    </div>
+</footer>
+</section> 
+<script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    });
+
+    document.querySelectorAll('.hidden').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>

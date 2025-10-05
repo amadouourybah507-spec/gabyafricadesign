@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact</title>
+</head>
+<body>
+
+    <style>
+        .hidden {
+          opacity: 0;
+          transform: translateY(50px);
+          transition: all 0.8s ease-out;
+        }
+    
+        .show {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        </style>
+        
+    
+        <header>
+            <nav class="arround">
+                <h1 id="gaby">GxDesign</h1>
+                <ul>
+                    <li> <a href="index.html">Acceuil</a></li>
+                    <li> <a href="Design.html">Design</a></li>
+                    <li> <a href="Formation.html">Formation</a></li>
+                    <li> <a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </header>
+        <section class="hidden">
+        <div class="contact-grid">
+            <div class="box-contact-1">
+                <h1>Contactez-nous</h1>
+                <p>Pour toute question ou demande, n'hésitez pas à nous contacter. Nous sommes là pour vous aider à  créer votre site unique.</p>
+                <h4>Assistance</h4>
+                <p>+224 611 915 817</p>
+                <p><strong>Support</strong></p>
+            </div>
+            <!--grid 2 formulaire-->
+            <div class="box-contact-2">
+                <form action="post" method="get">
+                    <div class="formulaire">
+                        <h1>Subscribe</h1>
+                        <input type="text" placeholder="Entrez votre nom & Prénom" minlength="8" maxlength="" pattern="[A-Za-z]+" title="Lettre uniquement de A-z" id="e" required>
+                        <input type="email" placeholder="Entrez votre adresse e-mail" minlength="" maxlength="" pattern="[a-z]+" title="Lettre uniquement de a-z" id="e" required>
+                        <input type="password" placeholder="Entrez votre mot de passe" minlength="" maxlength="" pattern="[0-9]+" title="Entrez uniquement les chiffres de 0 à 10" id="e" required>
+                        <label for="home" id="h">Homme</label>
+                        <input type="radio" name="home" id="h">
+                        <label for="home" id="h">Femme</label>
+                        <input type="radio" name="home" id="h">
+                        <button type="submit" id="v"><a href="mailto:amadouourybah507@gmail.com">Envoyer</a></button>
+                        <p><a href="#">Forget password !</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="hidden">
+        <div class="hi-b">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes basées en Guinée Conakry/ Koloma marché,  <br>où nous créons des designs uniques inspirées de l'esthétique africaine <br>contemporaine et du minimalisme luxueux</p>
+            <h4>Adresse</h4>
+            <p>Koloma marché près du pont</p>
+            <h4>Heures</h4>
+            <p>Lundi - Samédi</p>
+            <hr>
+            <p>De <Strong> 09h </Strong> a <strong> 22h</strong></p>
+
+        </div>
+
+    </section>
+        <script>
+            const observer = new IntersectionObserver((entries) => {
+              entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('show');
+                }
+              });
+            });
+        
+            document.querySelectorAll('.hidden').forEach((el) => observer.observe(el));
+          </script>
+</body>
+</html>
